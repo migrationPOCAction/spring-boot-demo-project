@@ -6,8 +6,14 @@ import org.springframework.web.bind.annotation.RestController;
 @RestController
 public class DemoController {
 
+    private final DemoService demoService;
+
+    public DemoController(DemoService demoService) {
+        this.demoService = demoService;
+    }
+
     @GetMapping("/hello")
     public String hello() {
-        return "Hello, World!";
+        return demoService.getServiceGreeting();
     }
 }
