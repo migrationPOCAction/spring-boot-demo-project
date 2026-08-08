@@ -6,6 +6,10 @@ import org.springframework.stereotype.Service;
 public class DemoService {
 
     public String getServiceGreeting() {
-        return "Service says hello!";
+        return "Service says hello! Updated!";
+    }
+
+    public String getAnotherServiceMessage() {
+        return "Another message from the service.";
     }
 }
